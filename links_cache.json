@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 10:35:08",
+  "updated_at": "2027-01-01 18:38:55",
   "last_error": null,
   "last_alert_sent_at": 0,
   "in_error_state": false,
@@ -11,7 +11,7 @@
       "manifest_url": "https://manhcuong2112003.github.io/Locket_by_Vincent/manifests/locket-beihang.plist",
       "install_url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fmanhcuong2112003.github.io%2FLocket_by_Vincent%2Fmanifests%2Flocket-beihang.plist",
       "ipa_url": "https://github.com/manhcuong2112003/Locket_by_Vincent/releases/download/v1.0-signed/LocketGold-beihang.ipa",
-      "signed_at": "2027-01-01 10:34:44",
+      "signed_at": "2027-01-01 18:38:24",
       "status": "active"
     },
     {
@@ -21,7 +21,7 @@
       "manifest_url": "https://manhcuong2112003.github.io/Locket_by_Vincent/manifests/locket-rakuten.plist",
       "install_url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fmanhcuong2112003.github.io%2FLocket_by_Vincent%2Fmanifests%2Flocket-rakuten.plist",
       "ipa_url": "https://github.com/manhcuong2112003/Locket_by_Vincent/releases/download/v1.0-signed/LocketGold-rakuten.ipa",
-      "signed_at": "2027-01-01 10:34:56",
+      "signed_at": "2027-01-01 18:38:45",
       "status": "active"
     },
     {
@@ -31,7 +31,7 @@
       "manifest_url": "https://manhcuong2112003.github.io/Locket_by_Vincent/manifests/locket-chinatelecom.plist",
       "install_url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fmanhcuong2112003.github.io%2FLocket_by_Vincent%2Fmanifests%2Flocket-chinatelecom.plist",
       "ipa_url": "https://github.com/manhcuong2112003/Locket_by_Vincent/releases/download/v1.0-signed/LocketGold-chinatelecom.ipa",
-      "signed_at": "2027-01-01 10:35:08",
+      "signed_at": "2027-01-01 18:38:55",
       "status": "active"
     }
   ],
@@ -59,7 +59,7 @@
       "icon": "./Shadowrocket – Cài đặt_files/locket-widget.png",
       "remote_ipa_url": "https://file.ipaomtk.com/Locket-Widget/Locket-Widget-IPAOMTK.com.ipa",
       "source_page_url": "https://ipaomtk.com/locket-widget/download/",
-      "updated_at": "2027-01-01 10:35:08",
+      "updated_at": "2027-01-01 18:38:55",
       "servers": [
         {
           "cert_id": "main/Beihang University.zip",
@@ -68,7 +68,7 @@
           "manifest_url": "https://manhcuong2112003.github.io/Locket_by_Vincent/manifests/locket-beihang.plist",
           "install_url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fmanhcuong2112003.github.io%2FLocket_by_Vincent%2Fmanifests%2Flocket-beihang.plist",
           "ipa_url": "https://github.com/manhcuong2112003/Locket_by_Vincent/releases/download/v1.0-signed/LocketGold-beihang.ipa",
-          "signed_at": "2027-01-01 10:34:44",
+          "signed_at": "2027-01-01 18:38:24",
           "status": "active"
         },
         {
@@ -78,7 +78,7 @@
           "manifest_url": "https://manhcuong2112003.github.io/Locket_by_Vincent/manifests/locket-rakuten.plist",
           "install_url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fmanhcuong2112003.github.io%2FLocket_by_Vincent%2Fmanifests%2Flocket-rakuten.plist",
           "ipa_url": "https://github.com/manhcuong2112003/Locket_by_Vincent/releases/download/v1.0-signed/LocketGold-rakuten.ipa",
-          "signed_at": "2027-01-01 10:34:56",
+          "signed_at": "2027-01-01 18:38:45",
           "status": "active"
         },
         {
@@ -88,7 +88,7 @@
           "manifest_url": "https://manhcuong2112003.github.io/Locket_by_Vincent/manifests/locket-chinatelecom.plist",
           "install_url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fmanhcuong2112003.github.io%2FLocket_by_Vincent%2Fmanifests%2Flocket-chinatelecom.plist",
           "ipa_url": "https://github.com/manhcuong2112003/Locket_by_Vincent/releases/download/v1.0-signed/LocketGold-chinatelecom.ipa",
-          "signed_at": "2027-01-01 10:35:08",
+          "signed_at": "2027-01-01 18:38:55",
           "status": "active"
         }
       ],
